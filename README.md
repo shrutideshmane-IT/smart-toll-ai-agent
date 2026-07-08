@@ -180,21 +180,6 @@ streamlit run frontend/dashboard.py
 
 ---
 
-## 📸 Screenshots
-
-### Dashboard
-
-(Add Screenshot Here)
-
-### AI Generated Report
-
-(Add Screenshot Here)
-
-### RAG Output
-
-(Add Screenshot Here)
-
----
 
 ## 🎯 Future Improvements
 
